@@ -137,9 +137,9 @@ private fun StorageHelperApp(model: StorageHelperViewModel) {
                     modifier = Modifier.fillMaxWidth(),
                     contentPadding = PaddingValues(vertical = 14.dp),
                     onClick = {
-                        openSettings(
+openSettings(
                             context = context,
-                            primary = Intent(Settings.ACTION_STORAGE_SETTINGS),
+                            primary = Intent(Settings.ACTION_INTERNAL_STORAGE_SETTINGS),
                             fallback = Intent(Settings.ACTION_SETTINGS),
                             label = "Storage settings",
                             onSuccess = model::reportLaunchSuccess,
